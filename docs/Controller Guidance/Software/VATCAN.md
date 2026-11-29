@@ -1,6 +1,9 @@
 ---
-title: VATCAN Bookings
+title: [Deprecated] VATCAN Bookings
 ---
+
+!!! warning "Deprecated"
+    As of AIRAC 2612, the VATCAN Bookings plugin is no longer included in any of the KWIQ sector files. It has been replaced with a version that is built into the Kuwait & Iraq Controller Plugin.
 
 VATCAN Bookings is a simple to use event booking system. Use the EuroScope plugin to see which aircraft are **event** & **non-event** aircraft. <br> The VATCAN Bookings plugin tells you if an aircraft is a booked flight or not, and can also provide you with that aircraft's slot time.
 
